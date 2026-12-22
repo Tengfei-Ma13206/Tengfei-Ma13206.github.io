@@ -7,12 +7,13 @@
     "chineseName": "马腾飞"
   },
   "profile": {
-    "summary": "I’m an AI master’s student at the Chinese University of Hong Kong. I study how robots anticipate the effects of their own actions.",
-    "biography": "My earlier work was in decentralized learning. Today I work on world models at PrimeBot. On Bilibili, I share Chinese-language walkthroughs of the robotics papers and code I’m reading.",
+    "summary": "I’m pursuing an AI master’s degree at the Chinese University of Hong Kong.",
+    "biography": "At TensorWorld, I work on TensorOrbit, studying how intelligent systems can predict the physical consequences of actions. My earlier work was in decentralized learning. I also share robotics papers and code walkthroughs on Bilibili.",
     "email": "backkom2021@qq.com",
     "wechat": {
       "id": "tengfeima-com",
-      "requestNote": "加好友时请备注来意。"
+      "requestNote": "加好友时请备注来意。",
+      "requestNoteEn": "Please mention your reason for connecting."
     },
     "ens": "tengfeima.eth",
     "platformAliasNote": "On Bilibili, RedNote, Douyin, WeChat Official Account and WeChat Channels, you can find me as 马腾飞每天更新.",
@@ -20,75 +21,89 @@
       {
         "label": "Bilibili",
         "url": "https://space.bilibili.com/287391327",
-        "group": "Chinese platforms"
+        "group": "Chinese platforms",
+        "labelZh": "哔哩哔哩"
       },
       {
         "label": "RedNote",
         "url": "https://www.xiaohongshu.com/user/profile/60e475d40000000001003b09",
-        "group": "Chinese platforms"
+        "group": "Chinese platforms",
+        "labelZh": "小红书"
       },
       {
         "label": "WeChat Official Account",
         "url": "",
         "group": "Chinese platforms",
-        "handle": "马腾飞每天更新"
+        "handle": "马腾飞每天更新",
+        "labelZh": "微信公众号"
       },
       {
         "label": "WeChat Channels",
         "url": "",
         "group": "Chinese platforms",
-        "handle": "马腾飞每天更新"
+        "handle": "马腾飞每天更新",
+        "labelZh": "微信视频号"
       },
       {
         "label": "Douyin",
         "url": "",
         "group": "Chinese platforms",
-        "handle": "马腾飞每天更新"
+        "handle": "马腾飞每天更新",
+        "labelZh": "抖音"
       },
       {
         "label": "Weibo",
         "url": "https://weibo.com/tengfeima13206",
-        "group": "Chinese platforms"
+        "group": "Chinese platforms",
+        "labelZh": "微博"
       },
       {
         "label": "X",
         "url": "https://x.com/TengfeiMa13206",
-        "group": "Other channels"
+        "group": "Other channels",
+        "labelZh": "X"
       },
       {
         "label": "YouTube",
         "url": "https://www.youtube.com/@tengfeima13206",
-        "group": "Other channels"
+        "group": "Other channels",
+        "labelZh": "YouTube"
       },
       {
         "label": "Instagram",
         "url": "https://www.instagram.com/tengfeima13206/",
-        "group": "Other channels"
+        "group": "Other channels",
+        "labelZh": "Instagram"
       },
       {
         "label": "TikTok",
         "url": "https://www.tiktok.com/@tengfeima13206",
-        "group": "Other channels"
+        "group": "Other channels",
+        "labelZh": "TikTok"
       },
       {
         "label": "Google Scholar",
         "url": "https://scholar.google.com/citations?user=-mtM0J8AAAAJ",
-        "group": "Research & work"
+        "group": "Research & work",
+        "labelZh": "Google 学术"
       },
       {
         "label": "Hugging Face",
         "url": "https://huggingface.co/tengfeima-ai",
-        "group": "Research & work"
+        "group": "Research & work",
+        "labelZh": "Hugging Face"
       },
       {
         "label": "GitHub",
         "url": "https://github.com/Tengfei-Ma13206",
-        "group": "Research & work"
+        "group": "Research & work",
+        "labelZh": "GitHub"
       },
       {
         "label": "LinkedIn",
         "url": "https://www.linkedin.com/in/tengfeima13206/",
-        "group": "Research & work"
+        "group": "Research & work",
+        "labelZh": "LinkedIn"
       }
     ],
     "education": [
@@ -96,35 +111,69 @@
         "title": "Master of Science in Artificial Intelligence",
         "school": "The Chinese University of Hong Kong",
         "period": "Sep 2025 – Mar 2027 (expected)",
-        "logo": "assets/logos/cuhk.webp"
+        "logo": "assets/logos/cuhk.webp",
+        "url": "https://www.cuhk.edu.hk/",
+        "schoolZh": "香港中文大学",
+        "titleZh": "人工智能理学硕士",
+        "periodZh": "2025.09 – 2027.03（预计）"
       },
       {
         "title": "Bachelor of Engineering in Electronic Information Engineering",
         "school": "The Chinese University of Hong Kong, Shenzhen",
         "period": "Sep 2021 – Jul 2025",
-        "logo": "assets/logos/cuhk-shenzhen.webp"
+        "logo": "assets/logos/cuhk-shenzhen.webp",
+        "url": "https://www.cuhk.edu.cn/en",
+        "schoolZh": "香港中文大学（深圳）",
+        "titleZh": "电子信息工程工学学士",
+        "periodZh": "2021.09 – 2025.07"
       }
     ],
     "experience": [
+      {
+        "company": "TensorWorld",
+        "companyZh": "TensorWorld",
+        "title": "Machine Learning Engineer",
+        "titleZh": "机器学习工程师",
+        "period": "Nov 2026 – Present",
+        "periodZh": "2026.11 – 至今",
+        "description": "I work on the development of TensorOrbit, an action-conditioned neural world simulator for physical AI and robotic learning.",
+        "descriptionZh": "负责 TensorOrbit 的开发：面向物理智能与机器人学习的动作条件神经世界模拟器。",
+        "url": "https://www.tensorworld.com/",
+        "logo": "assets/logos/tensorworld.svg",
+        "publication": "tensororbit",
+        "current": true
+      },
       {
         "company": "PrimeBot",
         "localName": "启元机器人",
         "logo": "assets/logos/primebot.webp",
         "title": "Machine Learning Engineer Intern, World Models",
         "location": "Shanghai, China",
-        "period": "Jun 2026 – present",
+        "period": "Jun – Nov 2026",
         "description": "I studied how to condition robot world models on actions and co-authored PrimeSim.",
-        "publication": "primesim"
+        "publication": "primesim",
+        "url": "https://www.primebot.com/",
+        "companyZh": "启元机器人",
+        "titleZh": "机器学习工程师实习生 · 世界模型",
+        "locationZh": "中国上海",
+        "periodZh": "2026.06 – 2026.11",
+        "descriptionZh": "研究机器人世界模型的动作条件注入，并共同署名 PrimeSim。"
       },
       {
         "company": "Lumos Robotics",
         "localName": "鹿明机器人",
         "logo": "assets/logos/lumos.webp",
-        "title": "World Model Algorithm Intern",
+        "title": "Machine Learning Engineer",
         "location": "Shenzhen, China",
         "period": "Apr – Jun 2026",
         "description": "I worked on world models for robot manipulation and co-authored PRIME W0.",
-        "publication": "prime-w0"
+        "publication": "prime-w0",
+        "url": "https://www.lumosbot.tech/",
+        "companyZh": "鹿明机器人",
+        "titleZh": "机器学习工程师",
+        "locationZh": "中国深圳",
+        "periodZh": "2026.04 – 2026.06",
+        "descriptionZh": "研究机器人操作的世界模型，并共同署名 PRIME W0。"
       },
       {
         "title": "Machine Learning Engineer Intern",
@@ -132,7 +181,13 @@
         "location": "Shanghai, China",
         "period": "Dec 2025 – Apr 2026",
         "description": "Explored vision-language-action models and world models for robotics.",
-        "logo": "assets/logos/sensetime.webp"
+        "logo": "assets/logos/sensetime.webp",
+        "url": "https://www.sensetime.com/en/",
+        "companyZh": "商汤科技",
+        "titleZh": "机器学习工程师实习生",
+        "locationZh": "中国上海",
+        "periodZh": "2025.12 – 2026.04",
+        "descriptionZh": "探索面向机器人的视觉语言动作模型与世界模型。"
       },
       {
         "title": "AI Solution Architect Intern",
@@ -140,7 +195,13 @@
         "location": "Beijing, China",
         "period": "Jun – Aug 2025",
         "description": "Built enterprise applications with speech synthesis, language models and Hailuo video generation.",
-        "logo": "assets/logos/minimax.webp"
+        "logo": "assets/logos/minimax.webp",
+        "url": "https://www.minimax.io/",
+        "companyZh": "MiniMax",
+        "titleZh": "AI 解决方案架构师实习生",
+        "locationZh": "中国北京",
+        "periodZh": "2025.06 – 2025.08",
+        "descriptionZh": "基于语音合成、语言模型和海螺视频生成模型构建企业应用。"
       },
       {
         "title": "Data Science Intern",
@@ -148,10 +209,22 @@
         "location": "Shenzhen, Guangdong, China",
         "period": "Dec 2024 – May 2025",
         "description": "Analyzed outbound calling data and driver pricing strategies.",
-        "logo": "assets/logos/lalamove.webp"
+        "logo": "assets/logos/lalamove.webp",
+        "url": "https://www.lalamove.com/",
+        "companyZh": "货拉拉",
+        "titleZh": "数据科学实习生",
+        "locationZh": "中国广东深圳",
+        "periodZh": "2024.12 – 2025.05",
+        "descriptionZh": "分析 AI 外呼数据与司机定价策略。"
       }
     ],
-    "contactNote": "I’m happy to talk about robotics, decentralized learning, cryptography and quantum computing over coffee."
+    "contactNote": "I’m happy to talk about robotics, decentralized learning, cryptography and quantum computing over coffee.",
+    "headline": "Building world models for physical intelligence.",
+    "headlineZh": "构建面向物理智能的世界模型。",
+    "summaryZh": "我目前在香港中文大学攻读人工智能硕士。",
+    "biographyZh": "我在 TensorWorld 负责 TensorOrbit 的开发，关注智能系统如何预测动作对物理世界的影响。此前，我曾研究去中心化学习，也在 B 站分享机器人方向的论文和代码解读。",
+    "contactNoteZh": "欢迎就机器人、去中心化学习、密码学和量子计算等话题进行交流。",
+    "platformAliasNoteZh": "我在 B 站、小红书、抖音、微信公众号和视频号均使用「马腾飞每天更新」这个名字。"
   },
   "products": [
     {
@@ -159,7 +232,9 @@
       "tagline": "Prediction markets",
       "description": "Ask a question and see which prediction markets inform the answer. The app connects market prices to an LLM-generated analysis.",
       "url": "https://polymarket-oracle-6rxe.vercel.app/",
-      "repo": "https://github.com/Tengfei-Ma13206/polymarket-oracle"
+      "repo": "https://github.com/Tengfei-Ma13206/polymarket-oracle",
+      "nameZh": "Polymarket Oracle",
+      "descriptionZh": "结合预测市场价格与大语言模型分析，了解哪些市场信号支持你的问题。"
     },
     {
       "name": "Qwen math post-training",
@@ -168,13 +243,17 @@
       "links": [
         {
           "label": "SFT weights",
-          "url": "https://huggingface.co/tengfeima-ai/Qwen2.5-0.5B-Math-SFT-Concise"
+          "url": "https://huggingface.co/tengfeima-ai/Qwen2.5-0.5B-Math-SFT-Concise",
+          "labelZh": "SFT 权重"
         },
         {
           "label": "GRPO weights",
-          "url": "https://huggingface.co/tengfeima-ai/Qwen2.5-0.5B-Math-GRPO-Concise"
+          "url": "https://huggingface.co/tengfeima-ai/Qwen2.5-0.5B-Math-GRPO-Concise",
+          "labelZh": "GRPO 权重"
         }
-      ]
+      ],
+      "nameZh": "Qwen 数学模型后训练",
+      "descriptionZh": "针对同一 Qwen2.5-0.5B 数学模型发布 SFT 与 GRPO 权重，支持对照实验。"
     }
   ],
   "publications": {
@@ -197,7 +276,10 @@
         "video": "assets/media/primesim-studio.mp4",
         "mediaLabel": "Three-view prediction",
         "mediaDescription": "A PrimeSim-generated robot rollout from three synchronized camera views.",
-        "credit": "PrimeBot Research · PrimeSim"
+        "credit": "PrimeBot Research · PrimeSim",
+        "titleZh": "PrimeSim：基于大规模跨本体示范的通用世界模型模拟器",
+        "abstractZh": "给定机器人动作，PrimeSim 预测三个同步视角中的未来画面，训练数据覆盖 22 种机器人平台、共 30,110 小时示范。",
+        "mediaLabelZh": "三视角预测"
       },
       {
         "id": "prime-w0",
@@ -214,7 +296,10 @@
         "video": "assets/media/prime-w0.mp4",
         "mediaLabel": "Real-robot demonstration",
         "mediaDescription": "Two physical robot arms manipulate a cloth in a Lumos Robotics demonstration.",
-        "credit": "Lumos Robotics · PRIME W0"
+        "credit": "Lumos Robotics · PRIME W0",
+        "titleZh": "PRIME W0：面向具身操作的世界模型物理先验",
+        "abstractZh": "PRIME W0 使用世界模型预测视觉子目标，策略结合预测与近期观测选择下一步动作。",
+        "mediaLabelZh": "真机演示"
       },
       {
         "title": "Beyond Centralized AI: Blockchain-Enabled Decentralized Learning",
@@ -222,7 +307,9 @@
         "venue": "Future Internet",
         "year": 2026,
         "abstract": "I worked with Daren Wang on the review’s methodology, analysis and first draft.",
-        "url": "https://doi.org/10.3390/fi18020098"
+        "url": "https://doi.org/10.3390/fi18020098",
+        "titleZh": "超越中心化 AI：区块链赋能的去中心化学习",
+        "abstractZh": "我与 Daren Wang 共同参与综述的方法设计、分析及初稿撰写。"
       },
       {
         "title": "DeRelayL: Sustainable Decentralized Relay Learning",
@@ -231,7 +318,9 @@
         "year": 2025,
         "abstract": "A decentralized training system in which participants take turns improving a shared model.",
         "url": "https://doi.org/10.1109/TMC.2025.3558544",
-        "codeUrl": "https://github.com/Tengfei-Ma13206/DeRelayL_Simulation"
+        "codeUrl": "https://github.com/Tengfei-Ma13206/DeRelayL_Simulation",
+        "titleZh": "DeRelayL：可持续的去中心化中继学习",
+        "abstractZh": "一种去中心化训练系统，各参与方轮流改进共享模型。"
       },
       {
         "title": "ARTEMIX: A Community-Boosting-Based Framework for Airdrop Hunter Detection in the Web3 Community",
@@ -239,7 +328,9 @@
         "venue": "Blockchain",
         "year": 2024,
         "abstract": "Detecting airdrop hunters from transaction patterns and community structure.",
-        "url": "https://doi.org/10.55092/blockchain20240010"
+        "url": "https://doi.org/10.55092/blockchain20240010",
+        "titleZh": "ARTEMIX：面向 Web3 社区的空投猎人检测框架",
+        "abstractZh": "通过交易模式和社区结构检测空投猎人。"
       }
     ]
   },
@@ -248,13 +339,48 @@
       "title": "Explorative Modeling · Episode 1",
       "description": "From diffusion models to explorative models for learning multimodal distributions.",
       "chineseTitle": "探索式模型，多峰分布训练新范式 · 12:21",
-      "url": "https://www.bilibili.com/video/BV1r3uN6kE1m/"
+      "url": "https://www.bilibili.com/video/BV1r3uN6kE1m/",
+      "titleZh": "Explorative Modeling · 第 1 集",
+      "descriptionZh": "从扩散模型到探索式模型，学习多峰分布。"
     },
     {
       "title": "MuchAdoAboutNoising · Episode 1",
       "description": "How manifold learning helps explain ActionDiT’s performance in robot control.",
       "chineseTitle": "流形学习 · ActionDiT 的能力不来自于多峰分布拟合 · 10:38",
-      "url": "https://www.bilibili.com/video/BV1RYb96nE7a/"
+      "url": "https://www.bilibili.com/video/BV1RYb96nE7a/",
+      "titleZh": "MuchAdoAboutNoising · 第 1 集",
+      "descriptionZh": "从流形学习的视角理解 ActionDiT 在机器人控制上的表现。"
+    }
+  ],
+  "featured": [
+    {
+      "id": "tensororbit",
+      "name": "TensorOrbit",
+      "company": "TensorWorld",
+      "tag": "Current work",
+      "tagZh": "当前工作",
+      "description": "An action-conditioned neural simulator for the physical world.",
+      "descriptionZh": "面向物理世界的动作条件神经模拟器。",
+      "url": "https://www.tensorworld.com/blog/orbit/v1.0/",
+      "label": "Technical report",
+      "labelZh": "技术报告",
+      "date": "Nov 2026",
+      "dateZh": "2026.11",
+      "art": "orbit"
+    },
+    {
+      "name": "PrimeSim",
+      "company": "PrimeBot Research",
+      "description": "A generalist action-conditioned world model simulator.",
+      "descriptionZh": "通用动作条件世界模型模拟器。",
+      "paper": "primesim"
+    },
+    {
+      "name": "PRIME W0",
+      "company": "Lumos Robotics",
+      "description": "Physical priors for embodied manipulation.",
+      "descriptionZh": "面向具身操作的世界模型物理先验。",
+      "paper": "prime-w0"
     }
   ]
 }
