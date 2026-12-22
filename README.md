@@ -4,10 +4,14 @@ The source for [tengfeima.com](https://tengfeima.com/), served by GitHub Pages.
 
 ## How to customize
 
-1. Edit `data/site.json` for publications, internships, education, videos, projects and contact details.
+1. Edit `data/site.json` for experience, education, highlights, publications, videos, side projects and contact details. Chinese translations use the same fields with a `Zh` suffix; URLs and dates remain in the same entry.
 2. Use a publication’s `id` in an experience entry to link that internship to its paper.
-3. Run `node scripts/prerender.mjs` to refresh the initial HTML, then commit the JSON and HTML together. The browser also reads the JSON so data-only edits still appear.
-4. To check the published HTML against the current data, run `node scripts/prerender.mjs --check`.
+3. Run `node scripts/prerender.mjs` to regenerate both `index.html` (English) and `zh.html` (Simplified Chinese), then commit the data, templates and both HTML pages together. The browser also reads the JSON so data-only edits still appear.
+4. To check both published pages and the language rules, run `node scripts/prerender.mjs --check` and `node scripts/check-language.mjs`.
+
+## Language selection
+
+The root page chooses the visitor’s saved language, or the primary browser language on a first visit (Chinese locales use Simplified Chinese; all other languages use English). A small timezone fallback applies only if the browser provides no language; there is no geolocation or IP lookup. The EN / 中文 control stores an explicit preference, and both languages are rendered as static HTML. Explicit `?lang=en` and `?lang=zh` links override the remembered choice.
 
 ## GitHub Pages deployment
 
@@ -21,4 +25,4 @@ The source for [tengfeima.com](https://tengfeima.com/), served by GitHub Pages.
 
 The [PrimeSim](https://qyrotech.github.io/PrimeSim-website/) team provides the three-view model rollout. The [PRIME W0](https://lucasjinreal.github.io/PRIME-W0/) team provides the real-robot cloth-folding footage. The page uses short local excerpts and stills from these demonstrations.
 
-The institution marks come from [PrimeBot](https://www.primebot.com/), [Lumos Robotics](https://www.lumosbot.tech/), [SenseTime](https://www.sensetime.com/), [MiniMax](https://www.minimax.io/), [Lalamove](https://www.lalamove.com/), [CUHK](https://www.cuhk.edu.hk/) and [CUHK-Shenzhen](https://www.cuhk.edu.cn/). Inter is distributed under the [SIL Open Font License](assets/fonts/OFL.txt).
+The institution marks come from [TensorWorld](https://www.tensorworld.com/), [PrimeBot](https://www.primebot.com/), [Lumos Robotics](https://www.lumosbot.tech/), [SenseTime](https://www.sensetime.com/), [MiniMax](https://www.minimax.io/), [Lalamove](https://www.lalamove.com/), [CUHK](https://www.cuhk.edu.hk/) and [CUHK-Shenzhen](https://www.cuhk.edu.cn/). Inter is distributed under the [SIL Open Font License](assets/fonts/OFL.txt).
