@@ -12,7 +12,7 @@ for (const lang of ["en","zh"]) {
   const zh = lang === "zh", file = zh ? "zh.html" : "index.html";
   const page = new URL("../"+file, import.meta.url);
   const canonical = "https://tengfeima.com/"+(zh?"zh.html":"");
-  const description = zh ? "马腾飞的个人主页：TensorWorld 机器学习工程师、香港中文大学人工智能硕士，关注具身智能与世界模型。" : "Tengfei Ma — machine learning engineer at TensorWorld and AI master's student at CUHK. Research in world models and physical intelligence.";
+  const description = zh ? "马腾飞的个人主页：TensorWorld 机器学习工程师，开发视频世界模型，每天在 B 站分享技术论文和研究解读。" : "Tengfei Ma — machine learning engineer at TensorWorld, developing video world models and sharing technical research videos daily on Bilibili.";
   const html = `<!doctype html>
 <html lang="${zh?"zh-Hans":"en"}">
 <head>

@@ -1,4 +1,4 @@
-// Manual language choice > explicit URL > browser locale > timezone fallback > English.
+// Explicit visit override > saved manual preference > browser locale > timezone fallback > English.
 (() => {
   const key = "tengfeima.language";
   const current = document.documentElement.lang.startsWith("zh") ? "zh" : "en";
@@ -9,7 +9,7 @@
   let target = current;
   if (choice === "en" || choice === "zh") {
     target = choice;
-    try { localStorage.setItem(key, choice); } catch { /* optional storage */ }
+    // An incoming shared URL is a one-visit override, not a manual preference.
   } else if (current === "en") {
     const locale = navigator.languages?.[0] || navigator.language;
     if (preferred === "en" || preferred === "zh") target = preferred;

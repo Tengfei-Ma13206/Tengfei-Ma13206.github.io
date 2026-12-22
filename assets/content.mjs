@@ -1,3 +1,5 @@
+import { countCalendarDays } from "./streak.mjs";
+
 function html(value = "") {
   return String(value ?? "").replace(/[&<>"']/g, ch => ({
     "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
@@ -57,15 +59,21 @@ function renderHero({ site, profile }, lang) {
   const w=locale(lang);
   const bilibili=profile.socialProfiles.find(channel=>channel.label==="Bilibili");
   const primaryName=lang==="zh"?site.chineseName:site.name, secondaryName=lang==="zh"?site.name:site.chineseName;
+  const daily=profile.dailyVideos;
+  const days=daily?countCalendarDays(daily.startDate,daily.throughDate):0;
   return `<section class="hero wrap" id="about" aria-labelledby="name">
     <div class="hero-heading"><span class="native-name" lang="${lang==="zh"?"en":"zh-Hans"}">${html(secondaryName)}</span>
-      <h1 id="name">${html(primaryName)}</h1>
-      <p class="hero-statement">${html(field(profile,"headline",lang))}</p></div>
+      <h1 id="name">${html(primaryName)}</h1></div>
     <div class="portrait"><img src="${html(site.avatar)}" width="1279" height="1627" alt="${html(primaryName)}" fetchpriority="high"></div>
     <div class="hero-copy">
-      <div class="now-line"><span class="status-dot"></span>${html(w.role)} <span class="now-separator">·</span> ${link("TensorWorld","https://www.tensorworld.com/")}</div>
+      <div class="hero-perspective"><span class="perspective-prefix">${html(field(profile,"headlinePrefix",lang))}</span><p class="hero-statement">${html(field(profile,"headline",lang))}</p></div>
       <p class="hero-intro">${html(field(profile,"summary",lang))}</p>
+      ${daily?`<a class="streak-card" href="${html(bilibili?.url)}" target="_blank" rel="noopener noreferrer" data-streak-start="${html(daily.startDate)}" data-streak-timezone="${html(daily.timeZone)}">
+        <strong data-streak-count>${days}</strong><span class="streak-copy"><b>${lang==="zh"?"天连续更新":"consecutive days"}</b><small>${lang==="zh"?"B 站每日技术视频":"Daily technical videos on Bilibili"}</small></span><span class="streak-arrow">${arrow}</span>
+      </a>`:""}
+      <div class="now-line"><span class="status-dot"></span>${html(w.role)} <span class="now-separator">·</span> ${link("TensorWorld","https://www.tensorworld.com/")}</div>
       <p class="bio">${html(field(profile,"biography",lang))}</p>
+      <p class="collaboration-note">${html(field(profile,"contactNote",lang))}</p>
     </div>
     <div class="hero-actions"><a class="contact-button" href="#connect">${w.getInTouch} ${arrow}</a>
       ${link(w.bilibili,bilibili?.url,'class="text-link"')}</div>
@@ -93,7 +101,7 @@ function renderTimeline(entries, data, lang) {
       <div class="timeline-copy"><h3>${orgName}</h3>
         <p class="role">${html(field(item,"title",lang))}${item.location?`<span class="place"> · ${html(field(item,"location",lang))}</span>`:""}</p>
         <span class="date">${html(field(item,"period",lang))}${item.current?`<span class="current-pill">${w.current}</span>`:""}</span>
-        ${description?`<p class="role-note">${description}</p>`:""}
+        ${description?`<p class="role-note">${description}${(item.links||[]).map(l=>` <span class="experience-resource">${link(field(l,"label",lang),l.url,"",arrow)}</span>`).join("")}</p>`:""}
       </div></li>`;
   }).join("\n")}</ul>`;
 }

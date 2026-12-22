@@ -1,3 +1,5 @@
+import { refreshStreak } from "./streak.mjs";
+
 const content = document.querySelector("#site-content");
 const menu = document.querySelector(".mobile-nav");
 const film = document.querySelector("#film");
@@ -68,6 +70,7 @@ async function refreshContent(){
     const {renderPortfolio}=await import("./content.mjs");
     const opened=[...content.querySelectorAll(".work-group[open]")].map(group=>group.id);
     content.innerHTML=renderPortfolio(data,lang);
+    refreshStreak(content);
     for(const id of opened){const group=document.getElementById(id);if(group)group.open=true;}
     revealWork(location.hash,true);setupReveals();updateActive();
   }catch(error){console.warn("Could not refresh the portfolio data.",error);}
@@ -116,4 +119,7 @@ film.addEventListener("click",event=>{
 film.addEventListener("close",()=>{
   video.pause();video.removeAttribute("src");video.load();filmTrigger?.focus({preventScroll:true});
 });
-revealWork(location.hash,true);setupReveals();updateActive();refreshContent();
+revealWork(location.hash,true);setupReveals();updateActive();refreshStreak(content);refreshContent();
+window.addEventListener("pageshow",()=>refreshStreak(content));
+document.addEventListener("visibilitychange",()=>{if(!document.hidden)refreshStreak(content);});
+setInterval(()=>refreshStreak(content),60_000);

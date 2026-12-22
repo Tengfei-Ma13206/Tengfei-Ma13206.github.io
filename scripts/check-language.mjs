@@ -18,9 +18,11 @@ assert.equal(scenario({browser:"zh-CN"}).redirected,"https://tengfeima.com/zh.ht
 assert.equal(scenario({browser:"zh-Hant-TW",path:"/#work"}).redirected,"https://tengfeima.com/zh.html#work");
 assert.equal(scenario({browser:"en-US",saved:"zh"}).redirected,"https://tengfeima.com/zh.html");
 assert.equal(scenario({browser:"zh-CN",saved:"en"}).redirected,null);
-assert.deepEqual(scenario({browser:"zh-CN",saved:"zh",path:"/index.html?lang=en#work"}),{redirected:null,value:"en"});
+assert.deepEqual(scenario({browser:"zh-CN",saved:"zh",path:"/index.html?lang=en#work"}),{redirected:null,value:"zh"});
 assert.equal(scenario({browser:"",zone:"Asia/Shanghai"}).redirected,"https://tengfeima.com/zh.html");
 assert.equal(scenario({browser:"",zone:"America/New_York"}).redirected,null);
 assert.equal(scenario({lang:"zh-Hans",path:"/zh.html",browser:"en-US",saved:"en"}).redirected,null);
-assert.deepEqual(scenario({lang:"zh-Hans",path:"/zh.html?lang=en",browser:"zh-CN"}),{redirected:"https://tengfeima.com/index.html?lang=en",value:"en"});
-console.log("Language selection: 10 tests passed.");
+assert.deepEqual(scenario({lang:"zh-Hans",path:"/zh.html?lang=en",browser:"zh-CN"}),{redirected:"https://tengfeima.com/index.html?lang=en",value:null});
+assert.deepEqual(scenario({lang:"zh-Hans",path:"/zh.html?lang=zh#work",saved:"en"}),{redirected:null,value:"en"});
+assert.deepEqual(scenario({lang:"en",path:"/index.html?lang=zh#work",browser:"en-US",saved:"en"}),{redirected:"https://tengfeima.com/zh.html?lang=zh#work",value:"en"});
+console.log("Language selection: 12 tests passed.");

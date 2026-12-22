@@ -7,11 +7,13 @@ The source for [tengfeima.com](https://tengfeima.com/), served by GitHub Pages.
 1. Edit `data/site.json` for experience, education, highlights, publications, videos, side projects and contact details. Chinese translations use the same fields with a `Zh` suffix; URLs and dates remain in the same entry.
 2. Use a publication’s `id` in an experience entry to link that internship to its paper.
 3. Run `node scripts/prerender.mjs` to regenerate both `index.html` (English) and `zh.html` (Simplified Chinese), then commit the data, templates and both HTML pages together. The browser also reads the JSON so data-only edits still appear.
-4. To check both published pages and the language rules, run `node scripts/prerender.mjs --check` and `node scripts/check-language.mjs`.
+4. To check both published pages and the language rules, run `node scripts/prerender.mjs --check` and `node scripts/check-language.mjs` plus `node scripts/check-streak.mjs`.
 
 ## Language selection
 
-The root page chooses the visitor’s saved language, or the primary browser language on a first visit (Chinese locales use Simplified Chinese; all other languages use English). A small timezone fallback applies only if the browser provides no language; there is no geolocation or IP lookup. The EN / 中文 control stores an explicit preference, and both languages are rendered as static HTML. Explicit `?lang=en` and `?lang=zh` links override the remembered choice.
+The root page chooses the visitor’s saved language, or the primary browser language on a first visit (Chinese locales use Simplified Chinese; all other languages use English). A small timezone fallback applies only if the browser provides no language; there is no geolocation or IP lookup. The EN / 中文 control stores an explicit preference, and both languages are rendered as static HTML. Explicit `?lang=en` and `?lang=zh` links override the language for that visit without changing the remembered choice. Only a manual switch changes the saved preference.
+
+The Bilibili counter uses the creator’s publishing calendar in Asia/Shanghai, counting March 31, 2026 as day 1. The prerendered fallback uses the last confirmed through-date; the browser automatically recomputes the displayed number. This counts calendar days, not individual verified uploads.
 
 ## GitHub Pages deployment
 

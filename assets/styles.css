@@ -381,3 +381,37 @@ h2 { font-size:clamp(2rem,3.2vw,2.65rem); font-weight:620; letter-spacing:-.055e
 .report-link .icon-arrow { margin-left:4px; }
 :lang(zh-Hans) .hero-statement { max-width:100%; }
 @media(max-width:680px) { :lang(zh-Hans) .hero-statement { font-size:clamp(1.06rem,4.3vw,1.5rem); } }
+/* Daily publishing is the personal statement, not a project advertisement. */
+.hero-statement { max-width:25ch; }
+.streak-card {
+  display:flex; align-items:center; gap:14px; width:fit-content; max-width:100%;
+  margin:15px 0 22px; padding:12px 17px 12px 14px;
+  border:1px solid #d9e6d9; border-radius:17px; background:#edf3ec;
+  color:var(--green); transition:transform .24s var(--ease),background .24s;
+}
+.streak-card:hover { transform:translateY(-2px); background:#e4eee3; }
+.streak-card>strong { font-size:2.65rem; line-height:1; letter-spacing:-.075em; font-weight:650; font-variant-numeric:tabular-nums; }
+.streak-copy { display:flex; flex-direction:column; gap:2px; }
+.streak-copy b { font-weight:650; font-size:.98rem; line-height:1.3; color:var(--ink); }
+.streak-copy small { color:var(--muted); font-size:.78rem; }
+.streak-arrow { margin-left:4px; align-self:center; font-size:.85rem; }
+.collaboration-note { font-size:.94rem; color:var(--muted); line-height:1.6; margin-top:9px; }
+.hero-copy .now-line { margin-top:2px; margin-bottom:0; }
+.hero-copy .bio { margin-top:7px; }
+.experience-resource { display:inline-block; margin:2px 0 0 2px; }
+.experience-resource .icon-arrow { margin-left:3px; }
+@media(max-width:680px) {
+  .streak-card { margin:13px 0 18px; padding:10px 13px; gap:12px; }
+  .streak-card>strong { font-size:2.25rem; }
+  .streak-copy b { font-size:.92rem; }
+  .hero-statement { font-size:clamp(1.1rem,4.5vw,1.65rem); }
+}
+
+.hero-perspective { margin:0 0 22px; }
+.perspective-prefix { color:var(--green); font-size:.78rem; font-weight:620; letter-spacing:.055em; display:block; margin-bottom:7px; }
+.hero-perspective .hero-statement { margin-top:0; max-width:31ch; font-size:clamp(1.35rem,2.65vw,1.94rem); font-weight:550; line-height:1.35; letter-spacing:-.032em; text-wrap:pretty; }
+:lang(zh-Hans) .hero-perspective .hero-statement { max-width:30ch; font-size:clamp(1.29rem,2vw,1.7rem); font-weight:520; letter-spacing:0; line-height:1.52; }
+@media(max-width:680px) {
+  .hero-perspective { margin-bottom:18px; }
+  .hero-perspective .hero-statement,:lang(zh-Hans) .hero-perspective .hero-statement { font-size:1.24rem; max-width:100%; }
+}

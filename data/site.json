@@ -7,8 +7,8 @@
     "chineseName": "马腾飞"
   },
   "profile": {
-    "summary": "I’m pursuing an AI master’s degree at the Chinese University of Hong Kong.",
-    "biography": "At TensorWorld, I work on TensorOrbit, studying how intelligent systems can predict the physical consequences of actions. My earlier work was in decentralized learning. I also share robotics papers and code walkthroughs on Bilibili.",
+    "summary": "Every day since March 31, 2026, I’ve shared videos on Bilibili explaining technical papers, research ideas and code.",
+    "biography": "I’m currently developing video world models at TensorWorld, where I work on TensorOrbit.",
     "email": "backkom2021@qq.com",
     "wechat": {
       "id": "tengfeima-com",
@@ -166,28 +166,35 @@
         "title": "Machine Learning Engineer",
         "location": "Shenzhen, China",
         "period": "Apr – Jun 2026",
-        "description": "I worked on world models for robot manipulation and co-authored PRIME W0.",
+        "description": "Researched vision-language-action (VLA) models and world models for robotics, and co-authored PRIME W0.",
         "publication": "prime-w0",
         "url": "https://www.lumosbot.tech/",
         "companyZh": "鹿明机器人",
         "titleZh": "机器学习工程师",
         "locationZh": "中国深圳",
         "periodZh": "2026.04 – 2026.06",
-        "descriptionZh": "研究机器人操作的世界模型，并共同署名 PRIME W0。"
+        "descriptionZh": "研究面向机器人的 VLA（视觉语言动作）模型与世界模型，并共同署名 PRIME W0。"
       },
       {
         "title": "Machine Learning Engineer Intern",
         "company": "SenseTime",
         "location": "Shanghai, China",
         "period": "Dec 2025 – Apr 2026",
-        "description": "Explored vision-language-action models and world models for robotics.",
+        "description": "Researched world-action models for embodied intelligence.",
         "logo": "assets/logos/sensetime.webp",
         "url": "https://www.sensetime.com/en/",
         "companyZh": "商汤科技",
         "titleZh": "机器学习工程师实习生",
         "locationZh": "中国上海",
         "periodZh": "2025.12 – 2026.04",
-        "descriptionZh": "探索面向机器人的视觉语言动作模型与世界模型。"
+        "descriptionZh": "研究用于具身智能的世界动作模型（World Action Models）。",
+        "links": [
+          {
+            "label": "Kairos 3.0 technical report",
+            "labelZh": "Kairos 3.0 技术报告",
+            "url": "https://arxiv.org/abs/2606.16533"
+          }
+        ]
       },
       {
         "title": "AI Solution Architect Intern",
@@ -218,13 +225,20 @@
         "descriptionZh": "分析 AI 外呼数据与司机定价策略。"
       }
     ],
-    "contactNote": "I’m happy to talk about robotics, decentralized learning, cryptography and quantum computing over coffee.",
-    "headline": "Building world models for physical intelligence.",
-    "headlineZh": "构建面向物理智能的世界模型。",
-    "summaryZh": "我目前在香港中文大学攻读人工智能硕士。",
-    "biographyZh": "我在 TensorWorld 负责 TensorOrbit 的开发，关注智能系统如何预测动作对物理世界的影响。此前，我曾研究去中心化学习，也在 B 站分享机器人方向的论文和代码解读。",
-    "contactNoteZh": "欢迎就机器人、去中心化学习、密码学和量子计算等话题进行交流。",
-    "platformAliasNoteZh": "我在 B 站、小红书、抖音、微信公众号和视频号均使用「马腾飞每天更新」这个名字。"
+    "contactNote": "I’m open to collaborating on AI, blockchain, quantum computing, quantitative finance, and independent content creation.",
+    "headline": "Life has different seasons. Right now, mine is about ambition, action, and persistence.",
+    "headlineZh": "生活有不同的阶段。我目前处于有野心、有行动、有坚持的阶段。",
+    "summaryZh": "从 2026 年 3 月 31 日起，我每天都在 B 站更新技术论文、研究思路与代码解读视频。",
+    "biographyZh": "目前在 TensorWorld 从事视频世界模型（Video World Models）的开发，负责 TensorOrbit。",
+    "contactNoteZh": "欢迎在 AI、区块链、量子计算、量化金融、自媒体等方向与我交流、合作。",
+    "platformAliasNoteZh": "我在 B 站、小红书、抖音、微信公众号和视频号均使用「马腾飞每天更新」这个名字。",
+    "dailyVideos": {
+      "startDate": "2026-03-31",
+      "throughDate": "2026-12-22",
+      "timeZone": "Asia/Shanghai"
+    },
+    "headlinePrefix": "A perspective I value",
+    "headlinePrefixZh": "我认可的观点"
   },
   "products": [
     {

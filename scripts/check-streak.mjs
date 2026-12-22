@@ -1,0 +1,13 @@
+import assert from "node:assert/strict";
+import { countCalendarDays, localDate, refreshStreak } from "../assets/streak.mjs";
+const start="2026-03-31";
+assert.equal(countCalendarDays(start,start),1);
+assert.equal(countCalendarDays(start,"2026-12-22"),267);
+assert.equal(countCalendarDays(start,"2026-12-23"),268);
+assert.equal(countCalendarDays(start,"2026-03-30"),0);
+assert.equal(localDate(new Date("2026-12-22T15:59:59Z"),"Asia/Shanghai"),"2026-12-22");
+assert.equal(localDate(new Date("2026-12-22T16:00:00Z"),"Asia/Shanghai"),"2026-12-23");
+const text={textContent:""};
+refreshStreak({querySelectorAll:()=>[{dataset:{streakStart:start,streakTimezone:"Asia/Shanghai"},querySelector:()=>text}]},new Date("2026-12-22T16:00:00Z"));
+assert.equal(text.textContent,"268");
+console.log("Daily publishing counter: 7 tests passed.");
