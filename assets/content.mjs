@@ -60,16 +60,15 @@ function renderHero({ site, profile }, lang) {
   const bilibili=profile.socialProfiles.find(channel=>channel.label==="Bilibili");
   const primaryName=lang==="zh"?site.chineseName:site.name, secondaryName=lang==="zh"?site.name:site.chineseName;
   const daily=profile.dailyVideos;
-  const days=daily?countCalendarDays(daily.startDate,daily.throughDate):0;
+  const days = daily && (daily.throughCount ?? countCalendarDays(daily.startDate, daily.throughDate));
   return `<section class="hero wrap" id="about" aria-labelledby="name">
     <div class="hero-heading"><span class="native-name" lang="${lang==="zh"?"en":"zh-Hans"}">${html(secondaryName)}</span>
       <h1 id="name">${html(primaryName)}</h1></div>
     <div class="portrait"><img src="${html(site.avatar)}" width="1279" height="1627" alt="${html(primaryName)}" fetchpriority="high"></div>
     <div class="hero-copy">
-      <div class="hero-perspective"><span class="perspective-prefix">${html(field(profile,"headlinePrefix",lang))}</span><p class="hero-statement">${html(field(profile,"headline",lang))}</p></div>
       <p class="hero-intro">${html(field(profile,"summary",lang))}</p>
-      ${daily?`<a class="streak-card" href="${html(bilibili?.url)}" target="_blank" rel="noopener noreferrer" data-streak-start="${html(daily.startDate)}" data-streak-timezone="${html(daily.timeZone)}">
-        <strong data-streak-count>${days}</strong><span class="streak-copy"><b>${lang==="zh"?"天连续更新":"consecutive days"}</b><small>${lang==="zh"?"B 站每日技术视频":"Daily technical videos on Bilibili"}</small></span><span class="streak-arrow">${arrow}</span>
+      ${daily?`<a class="streak-card" href="${html(bilibili?.url)}" target="_blank" rel="noopener noreferrer" data-streak-as-of="${html(daily.throughDate)}" data-streak-base="${html(days)}" data-streak-timezone="${html(daily.timeZone)}">
+        <strong data-streak-count>${html(days)}</strong><span class="streak-copy"><b>${lang==="zh"?"天连续更新":"consecutive days"}</b><small>${lang==="zh"?"B 站每日技术视频":"Daily technical videos on Bilibili"}</small></span><span class="streak-arrow">${arrow}</span>
       </a>`:""}
       <div class="now-line"><span class="status-dot"></span>${html(w.role)} <span class="now-separator">·</span> ${link("TensorWorld","https://www.tensorworld.com/")}</div>
       <p class="bio">${html(field(profile,"biography",lang))}</p>

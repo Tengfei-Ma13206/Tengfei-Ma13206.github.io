@@ -233,7 +233,6 @@ html { scroll-padding-top:86px; }
 .hero { grid-template-columns:minmax(0,1fr) clamp(215px,26vw,325px); gap:0 clamp(40px,7.6vw,92px); padding-block:clamp(66px,9vw,124px) clamp(62px,7.2vw,96px); }
 .native-name { color:var(--muted); letter-spacing:.13em; font-size:1.04rem; }
 h1 { font-size:clamp(3.8rem,7.5vw,6.4rem); font-weight:620; letter-spacing:-.075em; line-height:1; }
-.hero-statement { font-size:clamp(1.42rem,3vw,2.3rem); line-height:1.2; letter-spacing:-.045em; max-width:19ch; margin-top:22px; font-weight:570; color:var(--ink); text-wrap:balance; }
 .hero-copy { margin-top:24px; max-width:610px; }
 .now-line { display:flex; align-items:center; flex-wrap:wrap; gap:7px; font-size:.84rem; font-weight:580; color:var(--green); margin-bottom:10px; }
 .now-line a { text-decoration:underline; text-underline-offset:3px; }
@@ -309,7 +308,6 @@ h2 { font-size:clamp(2rem,3.2vw,2.65rem); font-weight:620; letter-spacing:-.055e
 .will-reveal { opacity:0; transform:translateY(14px); transition:opacity .52s var(--ease),transform .52s var(--ease); }
 .will-reveal.revealed { opacity:1; transform:none; }
 :lang(zh-Hans) .hero h1 { font-size:clamp(3.2rem,7vw,5.6rem); letter-spacing:.015em; }
-:lang(zh-Hans) .hero-statement { letter-spacing:-.02em; max-width:17ch; }
 :lang(zh-Hans) h2 { letter-spacing:-.035em; }
 :lang(zh-Hans) .timeline h3 { letter-spacing:0; }
 @media(max-width:1070px) {
@@ -341,7 +339,6 @@ h2 { font-size:clamp(2rem,3.2vw,2.65rem); font-weight:620; letter-spacing:-.055e
   h1 { font-size:clamp(2.17rem,9.5vw,4.1rem); letter-spacing:-.06em; }
   :lang(zh-Hans) .hero h1 { font-size:clamp(2.2rem,10vw,4rem); }
   .native-name { font-size:.9rem; }
-  .hero-statement { margin-top:15px; font-size:clamp(1.1rem,4.5vw,1.65rem); }
   .portrait { border-radius:17px; }
   .hero-copy { margin-top:24px; }
   .hero-intro { font-size:1.13rem; }
@@ -379,10 +376,6 @@ h2 { font-size:clamp(2rem,3.2vw,2.65rem); font-weight:620; letter-spacing:-.055e
 .ext-arrow { font-size:.78em; vertical-align:0; }
 .media-arrow .icon-arrow { width:13px;height:13px; }
 .report-link .icon-arrow { margin-left:4px; }
-:lang(zh-Hans) .hero-statement { max-width:100%; }
-@media(max-width:680px) { :lang(zh-Hans) .hero-statement { font-size:clamp(1.06rem,4.3vw,1.5rem); } }
-/* Daily publishing is the personal statement, not a project advertisement. */
-.hero-statement { max-width:25ch; }
 .streak-card {
   display:flex; align-items:center; gap:14px; width:fit-content; max-width:100%;
   margin:15px 0 22px; padding:12px 17px 12px 14px;
@@ -404,14 +397,4 @@ h2 { font-size:clamp(2rem,3.2vw,2.65rem); font-weight:620; letter-spacing:-.055e
   .streak-card { margin:13px 0 18px; padding:10px 13px; gap:12px; }
   .streak-card>strong { font-size:2.25rem; }
   .streak-copy b { font-size:.92rem; }
-  .hero-statement { font-size:clamp(1.1rem,4.5vw,1.65rem); }
-}
-
-.hero-perspective { margin:0 0 22px; }
-.perspective-prefix { color:var(--green); font-size:.78rem; font-weight:620; letter-spacing:.055em; display:block; margin-bottom:7px; }
-.hero-perspective .hero-statement { margin-top:0; max-width:31ch; font-size:clamp(1.35rem,2.65vw,1.94rem); font-weight:550; line-height:1.35; letter-spacing:-.032em; text-wrap:pretty; }
-:lang(zh-Hans) .hero-perspective .hero-statement { max-width:30ch; font-size:clamp(1.29rem,2vw,1.7rem); font-weight:520; letter-spacing:0; line-height:1.52; }
-@media(max-width:680px) {
-  .hero-perspective { margin-bottom:18px; }
-  .hero-perspective .hero-statement,:lang(zh-Hans) .hero-perspective .hero-statement { font-size:1.24rem; max-width:100%; }
 }
