@@ -13,7 +13,7 @@ The source for [tengfeima.com](https://tengfeima.com/), served by GitHub Pages.
 
 The root page chooses the visitor’s saved language, or the primary browser language on a first visit (Chinese locales use Simplified Chinese; all other languages use English). A small timezone fallback applies only if the browser provides no language; there is no geolocation or IP lookup. The EN / 中文 control stores an explicit preference, and both languages are rendered as static HTML. Explicit `?lang=en` and `?lang=zh` links override the language for that visit without changing the remembered choice. Only a manual switch changes the saved preference.
 
-The Bilibili counter uses the creator’s publishing calendar in Asia/Shanghai, counting March 31, 2026 as day 1. The prerendered fallback uses the last confirmed through-date; the browser automatically recomputes the displayed number. This counts calendar days, not individual verified uploads.
+March 31, 2026 is the date Tengfei started sharing videos on Bilibili. In `profile.dailyVideos`, `throughCount` records the streak on `throughDate`. Both language pages display this count before JavaScript loads. The browser adds one per calendar day at midnight in Asia/Shanghai. Update the date and count together when reconciling the tally with publishing records.
 
 ## GitHub Pages deployment
 

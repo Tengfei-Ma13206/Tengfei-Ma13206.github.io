@@ -7,7 +7,7 @@
     "chineseName": "马腾飞"
   },
   "profile": {
-    "summary": "Every day since March 31, 2026, I’ve shared videos on Bilibili explaining technical papers, research ideas and code.",
+    "summary": "I started sharing videos on Bilibili on March 31, 2026. My daily videos cover technical papers, research ideas and code.",
     "biography": "I’m currently developing video world models at TensorWorld, where I work on TensorOrbit.",
     "email": "backkom2021@qq.com",
     "wechat": {
@@ -226,19 +226,16 @@
       }
     ],
     "contactNote": "I’m open to collaborating on AI, blockchain, quantum computing, quantitative finance, and independent content creation.",
-    "headline": "Life has different seasons. Right now, mine is about ambition, action, and persistence.",
-    "headlineZh": "生活有不同的阶段。我目前处于有野心、有行动、有坚持的阶段。",
-    "summaryZh": "从 2026 年 3 月 31 日起，我每天都在 B 站更新技术论文、研究思路与代码解读视频。",
+    "summaryZh": "我从 2026 年 3 月 31 日开始在 B 站分享视频，日更内容包括技术论文、研究思路和代码解读。",
     "biographyZh": "目前在 TensorWorld 从事视频世界模型（Video World Models）的开发，负责 TensorOrbit。",
     "contactNoteZh": "欢迎在 AI、区块链、量子计算、量化金融、自媒体等方向与我交流、合作。",
     "platformAliasNoteZh": "我在 B 站、小红书、抖音、微信公众号和视频号均使用「马腾飞每天更新」这个名字。",
     "dailyVideos": {
       "startDate": "2026-03-31",
-      "throughDate": "2026-12-22",
+      "throughDate": "2026-12-24",
+      "throughCount": 267,
       "timeZone": "Asia/Shanghai"
-    },
-    "headlinePrefix": "A perspective I value",
-    "headlinePrefixZh": "我认可的观点"
+    }
   },
   "products": [
     {
